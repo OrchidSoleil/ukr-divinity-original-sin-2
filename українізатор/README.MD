@@ -22,7 +22,7 @@
        - **Для Steam:**
          - ..\SteamLibrary\steamapps\common\Divinity Original Sin 2\DefEd\Data\Localization
    - Тут знайдіть файл language.lsx і перейменуйте на language_backup.lsx
-3. Завантажте файл [divinity-os2-ukr-2.2.zip](https://github.com/OrchidSoleil/ukr-divinity-original-sin-2/releases/download/divinity-os2-ukr-2.2/divinity-os2-ukr-2.2.zip) 
+3. Завантажте файл [divinity-os2-ukr-2.3.zip](https://github.com/OrchidSoleil/ukr-divinity-original-sin-2/releases/download/divinity-os2-ukr-2.3/divinity-os2-ukr-2.3.zip) 
    - Розпакуйте його з заміною у теку ..\Divinity Original Sin 2\DefEd
      - Якщо питатиме, чи замінювати файли - погоджуйтесь.  
 4. Все! Можна запускати гру і насолоджуватися фортом Радість.
